@@ -1,3 +1,7 @@
+ul {
+    list-style: none;
+}
+
 li {
     background-color: rgb(231, 194, 156);
 }
@@ -9,6 +13,28 @@ li:hover {
 }
 
 li:active {
-    background-color: rgb(201, 148, 95);
+    background-color: rgb(229, 195, 90);
     font-style: italic;
+}
+
+li::before {
+    content: "🧡";
+    font-size: 15px;
+}
+
+li:hover::after {
+    content: "(Pick Me!)";
+    background-color: rgb(231, 177, 123);
+    margin-left: 4px;
+    font-size: 15px;
+    font-style: italic;
+}
+
+li:active::before {
+    content: "💛";
+}
+
+li:active::after {
+    content: "(Yay!)";
+    background-color: rgb(239, 215, 143);
 }
